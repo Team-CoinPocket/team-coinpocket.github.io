@@ -30,7 +30,7 @@ https://coinpocket.studio 에 공개되는 팀 사이트 (예전 주소 https://
 | 카드 모양 | `src/components/ProjectCard.astro` |
 | 공통 틀(머리말·꼬리말·색·글꼴) | `src/layouts/Base.astro` (색은 맨 아래 `:root` 의 `--` 값들) |
 | 첫 화면 모양 | `src/components/Home.astro` |
-| 로고 동전 / 첫 화면 동전 그림 | `src/components/CoinMark.astro` / `HeroCoins.astro` (탭 아이콘은 `public/favicon.svg`) |
+| 로고(주머니 + 동전, 게임 스플래시와 같은 그림) / 첫 화면 동전 그림 | `src/components/CoinMark.astro` / `HeroCoins.astro` (탭 아이콘은 `public/favicon.svg`) |
 | 공유 미리보기 이미지 (1200×630) | `public/og-ko.png`, `og-en.png`. 틀은 `scripts/og-image.html` (다시 찍는 명령이 맨 위에 있다). 팀 이름·한 줄 소개를 바꾸면 같이 고친다 |
 | 도메인 | `astro.config.mjs` 의 `site`, `public/CNAME`. 실제 연결은 저장소 Pages 설정 (`gh api repos/Team-CoinPocket/team-coinpocket.github.io/pages`) |
 | 게임 개인정보처리방침 `/<게임>/privacy/` | `src/privacy/<게임>/en.md` · `ko.md`. **손으로 고치지 않는다.** 원본은 게임 저장소 (Malachite: `D:/Projects/Games/Malachite/docs/privacy-policy.md`). 원본이 바뀌면 `node scripts/sync-privacy.mjs <게임> <원본 경로> [커밋]` 로 다시 가져온다 (커밋을 붙이면 다른 브랜치의 그 판을 가져온다). 본문을 바꿔야 할 일이 보이면 게임 쪽에 알린다. 빈칸(`[보호책임자]` 등)이 남아 있으면 메뉴에 링크를 걸지 않는다 |
