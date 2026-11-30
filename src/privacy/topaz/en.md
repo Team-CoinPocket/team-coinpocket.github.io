@@ -1,22 +1,23 @@
 ---
-source: "1581019 2026-11-18"
+source: "a74b6ed 2026-11-30"
 ---
 
-# Privacy Policy — Block Around: Pixel Puzzle
+# Privacy Policy — Lyradust: Star Block Puzzle
 
-Effective date: November 18, 2026
+Effective date: November 30, 2026
 
-Block Around: Pixel Puzzle ("the Game") is made by CoinPocket ("we"). This policy explains what information the Game collects, why, and the choices you have.
+Lyradust: Star Block Puzzle ("the Game") is made by CoinPocket ("we"). This policy explains what information the Game collects, why, and the choices you have.
 
 ## What we collect and why
 
 We do not ask for your real name, email address, or phone number.
-When you first open the Game, it creates a guest account automatically so that your progress and ranking can be saved. No sign-up is needed.
+When you open the Game, it signs you in with Google Play Games automatically if it is available on your device, so that your progress and ranking can be saved and restored. If Play Games sign-in is not available, it creates a guest account instead. No sign-up is needed.
 
 | Service | Information | Purpose |
 |---|---|---|
-| BACKND game server (AFI Inc.) | Guest account ID created on your device, an automatically generated display name (for example "Block12345"), game progress (levels cleared, coins, items), daily puzzle score and win streak, connection records (IP address, time), country derived from IP address | Saving progress, showing rankings, announcements, maintenance and update notices |
+| BACKND game server (AFI Inc.) | Account ID (linked to your Google Play Games player ID, or a guest account ID created on your device), an automatically generated display name (for example "Block12345"), game progress (levels cleared, coins, items, stardust and atlas records, tutorial and daily puzzle state), daily puzzle score and win streak, connection records (IP address, time), country derived from IP address | Saving progress, showing rankings, announcements, maintenance and update notices |
 | Google AdMob | Advertising ID, IP address, device and app information, ad interactions | Showing ads, measuring ads, preventing fraud |
+| Google Play Games Services | Play Games player ID and sign-in information managed by Google | Signing you in so your progress can be restored on reinstall or a new device |
 | Google Analytics for Firebase | App instance ID, gameplay events (for example: level started or ended, items used, ads watched), device and app information, approximate location derived from IP address (country/region) | Understanding how the Game is played so we can improve difficulty and fix problems |
 | Firebase Crashlytics | Installation ID, crash and error records, device and app information | Finding and fixing crashes |
 | Firebase Remote Config | Firebase installation ID, device and app information | Adjusting game settings without an app update |
@@ -26,9 +27,11 @@ When you first open the Game, it creates a guest account automatically so that y
 
 Your progress is also stored on your device.
 
-## Guest accounts
+## Accounts
 
-Your guest account lives on your device. If you uninstall the Game, clear its data, or change devices, the account cannot be signed in to again and its progress cannot be restored. Purchases of "Remove Ads" are tied to your Google Play account and are restored automatically.
+If you are signed in with Google Play Games, your progress is linked to that account. After reinstalling the Game or on a new device, sign in with the same Google account and your progress is restored.
+
+A guest account (used only when Play Games sign-in is not available) lives on your device. If you uninstall the Game, clear its data, or change devices, the guest account cannot be signed in to again and its progress cannot be restored. Purchases of "Remove Ads" are tied to your Google Play account and are restored automatically.
 
 ## Your choices
 
@@ -38,14 +41,25 @@ Your guest account lives on your device. If you uninstall the Game, clear its da
 
 <a id="delete-account"></a>
 
-## Deleting your account (Block Around: Pixel Puzzle, CoinPocket)
+## Deleting your account (Lyradust: Star Block Puzzle, CoinPocket)
 
-**In the Game:** Settings → Delete Account. This removes your guest account, display name, progress, and ranking records from the server, and erases the progress on your device. Removal from the server can take up to one hour and cannot be undone.
+**In the Game:** Settings → Delete Account. This removes your account (the Play Games-linked account or the guest account), display name, progress, and ranking records from the server, and erases the progress on your device. Removal from the server can take up to one hour and cannot be undone.
 
-**Without the Game** (for example, if you have already uninstalled it): email privacy@coinpocket.studio with the subject "Delete account — Block Around" and your display name (shown on the leaderboards and in Settings → Info, for example "Block12345"). If you still have the app instance ID from Settings → Info, include it too. We will delete the account and the related records within 10 days and reply to you.
+**Without the Game** (for example, if you have already uninstalled it): email privacy@coinpocket.studio with the subject "Delete account — Lyradust" and your display name (shown on the leaderboards and in Settings → Info, for example "Block12345"). If you still have the app instance ID from Settings → Info, include it too. We will delete the account and the related records within 10 days and reply to you.
 
 What is deleted: the server account, display name, progress, rankings, and the analytics data linked to your app instance ID.
 What is kept: crash reports are deleted automatically after 90 days. Purchase records are kept by Google Play under Google's policies, and "Remove Ads" stays with your Google Play account.
+
+<a id="delete-data"></a>
+
+## Deleting some of your data without deleting your account (Lyradust: Star Block Puzzle, CoinPocket)
+
+1. Open the Game and go to Settings → Info. Note the app instance ID and your display name.
+2. Email privacy@coinpocket.studio with the subject "Delete my data — Lyradust", the app instance ID and display name, and what you want deleted.
+3. We will delete it within 10 days and reply to you. To stop new play records and crash reports from being collected, turn off "Data" in the Game's settings.
+
+What is deleted: the analytics data (Google Analytics events) linked to your app instance ID.
+What is kept: your server account, display name, progress, and rankings stay until you delete your account (see above), because the Game needs them to save your progress. Crash reports are deleted automatically after 90 days, and analytics data you did not ask us to delete is deleted automatically after 14 months.
 
 ## Sharing
 
