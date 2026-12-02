@@ -1,10 +1,10 @@
 ---
-source: "a74b6ed 2026-11-30"
+source: "6416bb8 2026-12-02"
 ---
 
 # Privacy Policy — Lyradust: Star Block Puzzle
 
-Effective date: November 30, 2026
+Effective date: December 2, 2026
 
 Lyradust: Star Block Puzzle ("the Game") is made by CoinPocket ("we"). This policy explains what information the Game collects, why, and the choices you have.
 
@@ -15,13 +15,13 @@ When you open the Game, it signs you in with Google Play Games automatically if 
 
 | Service | Information | Purpose |
 |---|---|---|
-| BACKND game server (AFI Inc.) | Account ID (linked to your Google Play Games player ID, or a guest account ID created on your device), an automatically generated display name (for example "Block12345"), game progress (levels cleared, coins, items, stardust and atlas records, tutorial and daily puzzle state), daily puzzle score and win streak, connection records (IP address, time), country derived from IP address | Saving progress, showing rankings, announcements, maintenance and update notices |
+| BACKND game server (AFI Inc.) | Account ID (linked to your Google Play Games player ID, or a guest account ID created on your device), an automatically generated display name (for example "Block12345"), game progress (levels cleared, coins, items, stardust and atlas records, tutorial and daily puzzle state), daily puzzle score and win streak, connection records (IP address, time), country derived from IP address, purchase verification records (product, order number, purchase token, time) | Saving progress, showing rankings, announcements, maintenance and update notices, verifying purchases with Google Play to prevent fraud |
 | Google AdMob | Advertising ID, IP address, device and app information, ad interactions | Showing ads, measuring ads, preventing fraud |
 | Google Play Games Services | Play Games player ID and sign-in information managed by Google | Signing you in so your progress can be restored on reinstall or a new device |
 | Google Analytics for Firebase | App instance ID, gameplay events (for example: level started or ended, items used, ads watched), device and app information, approximate location derived from IP address (country/region) | Understanding how the Game is played so we can improve difficulty and fix problems |
 | Firebase Crashlytics | Installation ID, crash and error records, device and app information | Finding and fixing crashes |
 | Firebase Remote Config | Firebase installation ID, device and app information | Adjusting game settings without an app update |
-| Google Play Billing | Purchase records (product, time, status). We never receive your payment card details | Delivering in-app purchases |
+| Google Play Billing | Purchase records (product, order number, time, status). We never receive your payment card details | Delivering in-app purchases. The purchase receipt is checked through the BACKND game server before "Remove Ads" is granted |
 
 **Rankings are visible to other players.** Your display name, daily puzzle score, and win streak appear on the in-game leaderboards.
 
@@ -68,7 +68,7 @@ The BACKND game server is located in the Republic of Korea (Seoul). Google may p
 
 ## Retention and deletion
 
-- Server account data (account ID, display name, progress, rankings) is kept until you delete your account.
+- Server account data (account ID, display name, progress, rankings, purchase verification records) is kept until you delete your account.
 - Analytics data is kept for 14 months under the Google Analytics data retention setting for the Game, and then deleted automatically.
 - Crash reports are kept for 90 days.
 - When you ask us to delete your information, we delete the analytics data for your app instance ID and, if you ask, your server account.
